@@ -1,0 +1,12 @@
+README.md
+agents.py
+main.py
+memory.py
+pyproject.toml
+server.py
+iflow_mcp_ceilf6_wordmcp.egg-info/PKG-INFO
+iflow_mcp_ceilf6_wordmcp.egg-info/SOURCES.txt
+iflow_mcp_ceilf6_wordmcp.egg-info/dependency_links.txt
+iflow_mcp_ceilf6_wordmcp.egg-info/entry_points.txt
+iflow_mcp_ceilf6_wordmcp.egg-info/requires.txt
+iflow_mcp_ceilf6_wordmcp.egg-info/top_level.txt

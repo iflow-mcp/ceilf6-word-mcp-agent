@@ -1,5 +1,5 @@
 [project]
-name = "wordmcp"
+name = "iflow-mcp_ceilf6_wordmcp"
 version = "1.1.0"
 description = "Word document operations MCP server with multi-agent support"
 readme = "README.md"
@@ -13,6 +13,9 @@ dependencies = [
     "httpx>=0.25.0",
 ]
 
+[project.scripts]
+wordmcp = "main:mcp"
+
 [project.optional-dependencies]
 # AgentScope 多智能体支持（可选）
 agents = [
@@ -24,3 +27,9 @@ full = [
     "agentscope>=0.0.5",
 ]
 
+[tool.setuptools]
+py-modules = ["agents", "main", "memory", "server"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
